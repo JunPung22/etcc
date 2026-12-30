@@ -1,0 +1,13 @@
+# 공개할 파일만 허용한다. 로컬 src, 모델, 라이브러리, 배포 TAR,
+# release, inventory, build, install, log, 가상환경과 인증 파일은 모두 제외한다.
+*
+!/.gitignore
+!/.dockerignore
+!/Dockerfile.base
+!/Dockerfile
+!/README.md
+!/entrypoint.sh
+!/requirements-vision.txt
+!/scripts/
+!/scripts/check_vision.py
+!/scripts/test_offline.py
